@@ -1,4 +1,4 @@
-const API_BASE = "http://127.0.0.1:8000/api";
+const API_BASE = import.meta.env.VITE_API_BASE_URL || "https://contextguard-backend-sd8m.onrender.com/api";
 
 const SANDBOX_PROJECTS = [
   { id: 1, project_name: "Gemini Agent Sprint 🚀", description: "Integration of Google GenAI SDK and semantic vector indexing.", created_at: new Date(Date.now() - 3600000 * 48).toISOString() },
